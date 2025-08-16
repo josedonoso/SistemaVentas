@@ -49,5 +49,4 @@ Siga estos pasos para configurar el proyecto en su entorno de desarrollo local:
   - **/vista:** Contiene los archivos de la interfaz de usuario (vistas, parciales, assets).
 - **/config:** Archivos de configuración, incluyendo la conexión a la base de datos y el archivo SQL.
 - **/js:** Archivos JavaScript para funcionalidades específicas del frontend.
-- **/respaldo:** Archivos de respaldo y scripts de depuración.
 - **index.php:** Punto de entrada principal de la aplicación.
