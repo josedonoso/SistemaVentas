@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="shelfGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.05" />
+    </linearGradient>
+    
+    <linearGradient id="productGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.08" />
+    </linearGradient>
+    
+    <linearGradient id="floorGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0.05" />
+    </linearGradient>
+    
+    <radialGradient id="lightGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background pattern -->
+  <rect x="0" y="0" width="1200" height="800" fill="url(#floorGradient)"/>
+  
+  <!-- Geometric supermarket elements -->
+  <g opacity="0.6">
+    <!-- Left side - Modern shelf -->
+    <rect x="50" y="150" width="400" height="500" fill="url(#shelfGradient)" rx="20"/>
+    
+    <!-- Shelf levels -->
+    <rect x="70" y="180" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="70" y="280" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="70" y="380" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="70" y="480" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="70" y="580" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    
+    <!-- Products as geometric shapes -->
+    <!-- Row 1 - Circles (cans) -->
+    <circle cx="100" cy="220" r="12" fill="rgba(239, 68, 68, 0.8)"/>
+    <circle cx="150" cy="220" r="12" fill="rgba(59, 130, 246, 0.8)"/>
+    <circle cx="200" cy="220" r="12" fill="rgba(16, 185, 129, 0.8)"/>
+    <circle cx="250" cy="220" r="12" fill="rgba(245, 158, 11, 0.8)"/>
+    <circle cx="300" cy="220" r="12" fill="rgba(139, 92, 246, 0.8)"/>
+    <circle cx="350" cy="220" r="12" fill="rgba(236, 72, 153, 0.8)"/>
+    <circle cx="400" cy="220" r="12" fill="rgba(6, 182, 212, 0.8)"/>
+    
+    <!-- Row 2 - Squares (boxes) -->
+    <rect x="90" y="320" width="20" height="20" fill="rgba(239, 103, 22, 0.8)" rx="3"/>
+    <rect x="130" y="320" width="20" height="20" fill="rgba(99, 102, 241, 0.8)" rx="3"/>
+    <rect x="170" y="320" width="20" height="20" fill="rgba(34, 197, 94, 0.8)" rx="3"/>
+    <rect x="210" y="320" width="20" height="20" fill="rgba(234, 179, 8, 0.8)" rx="3"/>
+    <rect x="250" y="320" width="20" height="20" fill="rgba(168, 85, 247, 0.8)" rx="3"/>
+    <rect x="290" y="320" width="20" height="20" fill="rgba(244, 63, 94, 0.8)" rx="3"/>
+    <rect x="330" y="320" width="20" height="20" fill="rgba(20, 184, 166, 0.8)" rx="3"/>
+    <rect x="370" y="320" width="20" height="20" fill="rgba(132, 204, 22, 0.8)" rx="3"/>
+    
+    <!-- Row 3 - Rectangles (bottles) -->
+    <rect x="85" y="420" width="12" height="30" fill="rgba(254, 243, 199, 0.8)" rx="6"/>
+    <rect x="115" y="420" width="12" height="30" fill="rgba(219, 234, 254, 0.8)" rx="6"/>
+    <rect x="145" y="420" width="12" height="30" fill="rgba(220, 252, 231, 0.8)" rx="6"/>
+    <rect x="175" y="420" width="12" height="30" fill="rgba(254, 243, 199, 0.8)" rx="6"/>
+    <rect x="205" y="420" width="12" height="30" fill="rgba(233, 213, 255, 0.8)" rx="6"/>
+    <rect x="235" y="420" width="12" height="30" fill="rgba(252, 231, 243, 0.8)" rx="6"/>
+    <rect x="265" y="420" width="12" height="30" fill="rgba(207, 250, 254, 0.8)" rx="6"/>
+    <rect x="295" y="420" width="12" height="30" fill="rgba(254, 243, 199, 0.8)" rx="6"/>
+    <rect x="325" y="420" width="12" height="30" fill="rgba(219, 234, 254, 0.8)" rx="6"/>
+    <rect x="355" y="420" width="12" height="30" fill="rgba(220, 252, 231, 0.8)" rx="6"/>
+    <rect x="385" y="420" width="12" height="30" fill="rgba(254, 243, 199, 0.8)" rx="6"/>
+    
+    <!-- Row 4 - Small circles -->
+    <circle cx="100" cy="520" r="6" fill="rgba(239, 68, 68, 0.8)"/>
+    <circle cx="140" cy="520" r="6" fill="rgba(59, 130, 246, 0.8)"/>
+    <circle cx="180" cy="520" r="6" fill="rgba(16, 185, 129, 0.8)"/>
+    <circle cx="220" cy="520" r="6" fill="rgba(245, 158, 11, 0.8)"/>
+    <circle cx="260" cy="520" r="6" fill="rgba(139, 92, 246, 0.8)"/>
+    <circle cx="300" cy="520" r="6" fill="rgba(236, 72, 153, 0.8)"/>
+    <circle cx="340" cy="520" r="6" fill="rgba(6, 182, 212, 0.8)"/>
+    <circle cx="380" cy="520" r="6" fill="rgba(132, 204, 22, 0.8)"/>
+    
+    <!-- Row 5 - Triangles -->
+    <polygon points="100,620 110,600 120,620" fill="rgba(239, 68, 68, 0.8)"/>
+    <polygon points="140,620 150,600 160,620" fill="rgba(59, 130, 246, 0.8)"/>
+    <polygon points="180,620 190,600 200,620" fill="rgba(16, 185, 129, 0.8)"/>
+    <polygon points="220,620 230,600 240,620" fill="rgba(245, 158, 11, 0.8)"/>
+    <polygon points="260,620 270,600 280,620" fill="rgba(139, 92, 246, 0.8)"/>
+    <polygon points="300,620 310,600 320,620" fill="rgba(236, 72, 153, 0.8)"/>
+    <polygon points="340,620 350,600 360,620" fill="rgba(6, 182, 212, 0.8)"/>
+    <polygon points="380,620 390,600 400,620" fill="rgba(132, 204, 22, 0.8)"/>
+  </g>
+  
+  <!-- Right side - Modern shelf -->
+  <g opacity="0.6">
+    <rect x="750" y="150" width="400" height="500" fill="url(#shelfGradient)" rx="20"/>
+    
+    <!-- Shelf levels -->
+    <rect x="770" y="180" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="770" y="280" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="770" y="380" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="770" y="480" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    <rect x="770" y="580" width="360" height="8" fill="rgba(255,255,255,0.2)" rx="4"/>
+    
+    <!-- Different product arrangement -->
+    <!-- Row 1 - Hexagons -->
+    <polygon points="800,220 810,210 820,210 830,220 820,230 810,230" fill="rgba(239, 68, 68, 0.8)"/>
+    <polygon points="840,220 850,210 860,210 870,220 860,230 850,230" fill="rgba(59, 130, 246, 0.8)"/>
+    <polygon points="880,220 890,210 900,210 910,220 900,230 890,230" fill="rgba(16, 185, 129, 0.8)"/>
+    <polygon points="920,220 930,210 940,210 950,220 940,230 930,230" fill="rgba(245, 158, 11, 0.8)"/>
+    <polygon points="960,220 970,210 980,210 990,220 980,230 970,230" fill="rgba(139, 92, 246, 0.8)"/>
+    <polygon points="1000,220 1010,210 1020,210 1030,220 1020,230 1010,230" fill="rgba(236, 72, 153, 0.8)"/>
+    <polygon points="1040,220 1050,210 1060,210 1070,220 1060,230 1050,230" fill="rgba(6, 182, 212, 0.8)"/>
+    <polygon points="1080,220 1090,210 1100,210 1110,220 1100,230 1090,230" fill="rgba(132, 204, 22, 0.8)"/>
+    
+    <!-- Row 2 - Diamonds -->
+    <polygon points="800,320 810,310 820,320 810,330" fill="rgba(239, 103, 22, 0.8)"/>
+    <polygon points="830,320 840,310 850,320 840,330" fill="rgba(99, 102, 241, 0.8)"/>
+    <polygon points="860,320 870,310 880,320 870,330" fill="rgba(34, 197, 94, 0.8)"/>
+    <polygon points="890,320 900,310 910,320 900,330" fill="rgba(234, 179, 8, 0.8)"/>
+    <polygon points="920,320 930,310 940,320 930,330" fill="rgba(168, 85, 247, 0.8)"/>
+    <polygon points="950,320 960,310 970,320 960,330" fill="rgba(244, 63, 94, 0.8)"/>
+    <polygon points="980,320 990,310 1000,320 990,330" fill="rgba(20, 184, 166, 0.8)"/>
+    <polygon points="1010,320 1020,310 1030,320 1020,330" fill="rgba(132, 204, 22, 0.8)"/>
+    <polygon points="1040,320 1050,310 1060,320 1050,330" fill="rgba(239, 68, 68, 0.8)"/>
+    <polygon points="1070,320 1080,310 1090,320 1080,330" fill="rgba(59, 130, 246, 0.8)"/>
+    
+    <!-- Row 3 - Ovals -->
+    <ellipse cx="800" cy="420" rx="15" ry="8" fill="rgba(254, 243, 199, 0.8)"/>
+    <ellipse cx="830" cy="420" rx="15" ry="8" fill="rgba(219, 234, 254, 0.8)"/>
+    <ellipse cx="860" cy="420" rx="15" ry="8" fill="rgba(220, 252, 231, 0.8)"/>
+    <ellipse cx="890" cy="420" rx="15" ry="8" fill="rgba(254, 243, 199, 0.8)"/>
+    <ellipse cx="920" cy="420" rx="15" ry="8" fill="rgba(233, 213, 255, 0.8)"/>
+    <ellipse cx="950" cy="420" rx="15" ry="8" fill="rgba(252, 231, 243, 0.8)"/>
+    <ellipse cx="980" cy="420" rx="15" ry="8" fill="rgba(207, 250, 254, 0.8)"/>
+    <ellipse cx="1010" cy="420" rx="15" ry="8" fill="rgba(254, 243, 199, 0.8)"/>
+    <ellipse cx="1040" cy="420" rx="15" ry="8" fill="rgba(219, 234, 254, 0.8)"/>
+    <ellipse cx="1070" cy="420" rx="15" ry="8" fill="rgba(220, 252, 231, 0.8)"/>
+    
+    <!-- Row 4 - Stars -->
+    <polygon points="800,520 805,510 810,520 805,530" fill="rgba(239, 68, 68, 0.8)"/>
+    <polygon points="820,520 825,510 830,520 825,530" fill="rgba(59, 130, 246, 0.8)"/>
+    <polygon points="840,520 845,510 850,520 845,530" fill="rgba(16, 185, 129, 0.8)"/>
+    <polygon points="860,520 865,510 870,520 865,530" fill="rgba(245, 158, 11, 0.8)"/>
+    <polygon points="880,520 885,510 890,520 885,530" fill="rgba(139, 92, 246, 0.8)"/>
+    <polygon points="900,520 905,510 910,520 905,530" fill="rgba(236, 72, 153, 0.8)"/>
+    <polygon points="920,520 925,510 930,520 925,530" fill="rgba(6, 182, 212, 0.8)"/>
+    <polygon points="940,520 945,510 950,520 945,530" fill="rgba(132, 204, 22, 0.8)"/>
+    <polygon points="960,520 965,510 970,520 965,530" fill="rgba(239, 103, 22, 0.8)"/>
+    <polygon points="980,520 985,510 990,520 985,530" fill="rgba(99, 102, 241, 0.8)"/>
+    <polygon points="1000,520 1005,510 1010,520 1005,530" fill="rgba(34, 197, 94, 0.8)"/>
+    <polygon points="1020,520 1025,510 1030,520 1025,530" fill="rgba(234, 179, 8, 0.8)"/>
+    <polygon points="1040,520 1045,510 1050,520 1045,530" fill="rgba(168, 85, 247, 0.8)"/>
+    <polygon points="1060,520 1065,510 1070,520 1065,530" fill="rgba(244, 63, 94, 0.8)"/>
+    <polygon points="1080,520 1085,510 1090,520 1085,530" fill="rgba(20, 184, 166, 0.8)"/>
+    <polygon points="1100,520 1105,510 1110,520 1105,530" fill="rgba(132, 204, 22, 0.8)"/>
+    
+    <!-- Row 5 - Crosses -->
+    <g transform="translate(800, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(239, 68, 68, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(239, 68, 68, 0.8)"/>
+    </g>
+    <g transform="translate(830, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(59, 130, 246, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(59, 130, 246, 0.8)"/>
+    </g>
+    <g transform="translate(860, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(16, 185, 129, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(16, 185, 129, 0.8)"/>
+    </g>
+    <g transform="translate(890, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(245, 158, 11, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(245, 158, 11, 0.8)"/>
+    </g>
+    <g transform="translate(920, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(139, 92, 246, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(139, 92, 246, 0.8)"/>
+    </g>
+    <g transform="translate(950, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(236, 72, 153, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(236, 72, 153, 0.8)"/>
+    </g>
+    <g transform="translate(980, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(6, 182, 212, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(6, 182, 212, 0.8)"/>
+    </g>
+    <g transform="translate(1010, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(132, 204, 22, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(132, 204, 22, 0.8)"/>
+    </g>
+    <g transform="translate(1040, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(239, 103, 22, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(239, 103, 22, 0.8)"/>
+    </g>
+    <g transform="translate(1070, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(99, 102, 241, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(99, 102, 241, 0.8)"/>
+    </g>
+    <g transform="translate(1100, 620)">
+      <rect x="-2" y="-8" width="4" height="16" fill="rgba(34, 197, 94, 0.8)"/>
+      <rect x="-8" y="-2" width="16" height="4" fill="rgba(34, 197, 94, 0.8)"/>
+    </g>
+  </g>
+  
+  <!-- Center aisle with modern design -->
+  <rect x="500" y="200" width="200" height="400" fill="url(#floorGradient)" opacity="0.3" rx="20"/>
+  
+  <!-- Modern shopping cart -->
+  <g transform="translate(580, 450)" opacity="0.8">
+    <!-- Cart body -->
+    <rect x="0" y="0" width="40" height="25" fill="rgba(255,255,255,0.2)" rx="5"/>
+    <!-- Cart handle -->
+    <rect x="35" y="5" width="3" height="15" fill="rgba(255,255,255,0.3)" rx="1"/>
+    <!-- Cart wheels -->
+    <circle cx="8" cy="30" r="4" fill="rgba(255,255,255,0.4)"/>
+    <circle cx="32" cy="30" r="4" fill="rgba(255,255,255,0.4)"/>
+    <!-- Cart contents -->
+    <rect x="5" y="5" width="30" height="15" fill="rgba(255,255,255,0.1)" rx="2"/>
+  </g>
+  
+  <!-- Floating price tags -->
+  <g opacity="0.7">
+    <rect x="60" y="120" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="760" y="120" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="60" y="220" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="760" y="220" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="60" y="320" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="760" y="320" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="60" y="420" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="760" y="420" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="60" y="520" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+    <rect x="760" y="520" width="30" height="12" fill="rgba(255,255,255,0.3)" rx="6"/>
+  </g>
+  
+  <!-- Modern ceiling lights -->
+  <g opacity="0.4">
+    <circle cx="200" cy="80" r="20" fill="url(#lightGradient)"/>
+    <circle cx="600" cy="80" r="20" fill="url(#lightGradient)"/>
+    <circle cx="1000" cy="80" r="20" fill="url(#lightGradient)"/>
+    <!-- Light beams -->
+    <rect x="195" y="100" width="10" height="50" fill="rgba(255,255,255,0.1)"/>
+    <rect x="595" y="100" width="10" height="50" fill="rgba(255,255,255,0.1)"/>
+    <rect x="995" y="100" width="10" height="50" fill="rgba(255,255,255,0.1)"/>
+  </g>
+  
+  <!-- Abstract geometric patterns -->
+  <g opacity="0.2">
+    <!-- Left side patterns -->
+    <circle cx="100" cy="100" r="30" fill="rgba(255,255,255,0.1)"/>
+    <rect x="300" y="80" width="40" height="40" fill="rgba(255,255,255,0.1)" rx="20"/>
+    
+    <!-- Right side patterns -->
+    <circle cx="1100" cy="100" r="30" fill="rgba(255,255,255,0.1)"/>
+    <rect x="860" y="80" width="40" height="40" fill="rgba(255,255,255,0.1)" rx="20"/>
+    
+    <!-- Center patterns -->
+    <polygon points="600,100 610,80 620,100 610,120" fill="rgba(255,255,255,0.1)"/>
+    <polygon points="580,100 590,80 600,100 590,120" fill="rgba(255,255,255,0.1)"/>
+  </g>
+  
+  <!-- Subtle grid pattern -->
+  <g opacity="0.05">
+    <defs>
+      <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+        <path d="M 50 0 L 0 0 0 50" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect width="1200" height="800" fill="url(#grid)"/>
+  </g>
+</svg> 
